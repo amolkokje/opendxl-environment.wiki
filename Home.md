@@ -1,6 +1,7 @@
 Welcome to the opendxl-environment wiki!
 
 **Instructions to create a new container:**
+
 If you want to create a centos based docker container, remove the file Dockerfile after the checkout. If you want to create a debian, then remove the file Dockerfile_Centos. 
 
 BUILD: docker build -t <image_name> <docker_file_location_folder>
